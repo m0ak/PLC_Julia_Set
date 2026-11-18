@@ -1,0 +1,15 @@
+# Rust build artifacts (compiled binaries and intermediate files)
+/target/
+
+# Local rendered PPM image outputs and test artifacts
+*.ppm
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# IDE and Editor configurations (VS Code, JetBrains, etc.)
+.vscode/
+.idea/
+*.swp
+*.swo
