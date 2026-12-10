@@ -1,11 +1,10 @@
-// implement the Pixel struct and traits here
 use std::fmt;
 
 #[derive(Debug, Copy, Clone, PartialEq)]
-struct Pixel {
-    r: u8,
-    g: u8,
-    b: u8,
+pub struct Pixel {
+    pub r: u8,
+    pub g: u8,
+    pub b: u8,
 }
 
 impl fmt::Display for Pixel {
